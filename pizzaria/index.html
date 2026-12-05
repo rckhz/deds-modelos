@@ -1,0 +1,91 @@
+﻿<!doctype html>
+<html lang="pt-BR" data-type="place">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<meta name="site-kind" content="other">
+<meta name="theme-color" content="#f9f3e6">
+<meta name="description" content="Monte sua pizza no Forno da Maré Alta. Entrega em Santos e retirada no Boqueirão.">
+<meta property="og:title" content="Forno da Maré Alta · Pizza em Santos">
+<meta property="og:description" content="Monte sua pizza para entrega em Santos ou retirada no Boqueirão.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+<title>Forno da Maré Alta · Pizza em Santos</title>
+</head>
+<body>
+<a class="skip" href="#cardapio">Pular para o cardápio</a>
+<header class="top wrap">
+<a class="brand" href="#inicio">Forno da Maré Alta</a>
+<a class="button outline" target="_blank" rel="noopener" href="https://wa.me/5513999999999?text=Ol%C3%A1%2C%20Forno%20da%20Mar%C3%A9%20Alta!">WhatsApp</a>
+</header>
+<div class="layout wrap">
+<main id="inicio">
+<section class="hero" data-enter>
+<div class="hero-copy">
+<p class="eyebrow">Boqueirão · Santos</p>
+<h1>Pizza quente.<br>Do forno à porta.</h1>
+<p>Peça para entregar em Santos ou retire no Boqueirão.</p>
+<p id="status" class="status" role="status"></p>
+<a class="button" href="#cardapio">Ver cardápio</a>
+</div>
+<img src="img/forno.jpg" alt="Pizza dourada saindo do forno em uma pá" fetchpriority="high">
+</section>
+<section id="cardapio" aria-labelledby="menu-title">
+<h2 id="menu-title">Cardápio</h2>
+<div class="categories" aria-label="Categorias do cardápio">
+<button type="button" data-category="salgadas" aria-pressed="true">Pizzas salgadas</button>
+<button type="button" data-category="doces" aria-pressed="false">Pizzas doces</button>
+<button type="button" data-category="bebidas" aria-pressed="false">Bebidas</button>
+<button type="button" data-category="bordas" aria-pressed="false">Bordas</button>
+</div>
+<div id="menu" class="cards"></div>
+</section>
+<section class="visit" aria-labelledby="visit-title">
+<h2 id="visit-title">No Boqueirão.</h2>
+<p>Terça a domingo, das 18h às 23h30.</p>
+<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Boqueir%C3%A3o%2C+Santos%2C+SP">Ver bairro no mapa</a>
+</section>
+</main>
+<aside class="sidebar" aria-label="Sacola do pedido">
+<button type="button" id="mobile-bag" aria-controls="bag" aria-expanded="false"><span id="mobile-count">Sacola · 0 itens</span><strong id="mobile-total">R$ 0,00</strong></button>
+<div id="bag" class="bag">
+<div class="bag-heading"><h2>Sua sacola</h2><button type="button" id="close-bag">Fechar</button></div>
+<p id="bag-notice" class="notice" hidden></p>
+<div id="items"></div>
+<form id="checkout" hidden>
+<label>Como quer receber?<select name="fulfillment"><option>Entrega</option><option>Retirada</option></select></label>
+<div id="delivery">
+<label>Bairro<select name="district" required><option value="">Escolha seu bairro</option></select></label>
+<label>Endereço para entrega<input name="address" placeholder="Rua, número e complemento" required maxlength="180"></label>
+</div>
+<label>Forma de pagamento<select name="payment"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select></label>
+<label id="change-field" hidden>Troco para quanto? (R$)<input name="change" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0 se não precisar"></label>
+<label>Observações <span class="muted">(opcional)</span><textarea name="notes" rows="2" maxlength="300"></textarea></label>
+<div id="totals"></div>
+<button class="button send">Enviar pedido pelo WhatsApp</button>
+</form>
+</div>
+</aside>
+</div>
+<footer class="wrap">
+<p>Fotos: <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a></p>
+<p>Site modelo criado pela Deds · <a href="https://deds.com.br">deds.com.br</a></p>
+</footer>
+<dialog id="pizza" aria-labelledby="pizza-title">
+<form id="builder">
+<div class="bag-heading"><h2 id="pizza-title">Monte sua pizza</h2><button type="button" id="close-pizza">Fechar</button></div>
+<label>Tamanho<select name="size"><option value="0">Broto</option><option value="1">Média</option><option value="2" selected>Grande</option><option value="3">Família</option></select></label>
+<label>Como você quer?<select name="split"><option value="whole">Inteira</option><option value="half">Meia a meia</option></select></label>
+<label id="first-flavor-label"><span>Sabor</span><select name="first"></select></label>
+<label id="second-flavor-label" hidden>Segunda metade<select name="second"></select></label>
+<label>Borda<select name="crust"><option value="">Sem borda recheada</option></select></label>
+<p id="half-hint" class="muted" hidden>Vale o preço do sabor mais caro.</p>
+<div class="builder-bottom"><strong id="pizza-price" aria-live="polite"></strong><button class="button">Adicionar à sacola</button></div>
+</form>
+</dialog>
+<div id="announcement" class="sr-only" role="status"></div>
+</body>
+</html>
