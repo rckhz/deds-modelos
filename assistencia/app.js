@@ -21,7 +21,7 @@ function estimate(){
   const fee = pickup ? 19.90 : 0;
   const range = money(low) + " a " + money(high);
   const total = money(low+fee) + " a " + money(high+fee);
-  const delivery = pickup ? "Coleta em Santos · R$ 19,90" : "Entrega na oficina";
+  const delivery = pickup ? "Coleta em Curitiba · R$ 19,90" : "Entrega na oficina";
   wizard.querySelector("#summary").innerHTML = "<strong>"+range+"</strong><br>Prazo estimado: "+times[index]+" · Garantia: 90 dias<br>"+delivery+"<br>Total estimado: "+total;
   wizard.querySelector("#send").href = whatsapp("Olá! Gostaria de um orçamento para "+brand+" "+model+". Defeito: "+defect+". Reparo estimado: "+range+". "+delivery+". Total estimado: "+total+".");
 }

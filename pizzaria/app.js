@@ -18,8 +18,8 @@ const menu = {
 const pizzas = [...menu.salgadas, ...menu.doces];
 const sizes = ['Broto', 'Média', 'Grande', 'Família'];
 const districts = {
-  Aparecida: 590, Boqueirão: 390, 'Campo Grande': 790, Embaré: 490, Gonzaga: 450,
-  'José Menino': 690, 'Ponta da Praia': 650, Pompeia: 550, 'Vila Mathias': 850,
+  Juvevê: 590, Cabral: 390, 'Boa Vista': 790, Ahú: 490, Batel: 450,
+  'São Lourenço': 690, 'Centro Cívico': 650, Bacacheri: 550, 'Hugo Lange': 850,
 };
 const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
 const clock = new Intl.DateTimeFormat('en-GB', { weekday: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: 'America/Sao_Paulo' });
@@ -201,7 +201,7 @@ checkout.addEventListener('submit', event => {
     `Subtotal: ${money(subtotal)}`,
     delivery ? `Taxa de entrega: ${money(fee)}` : 'Retirada: grátis',
     `*Total: ${money(total)}*`, '',
-    delivery ? `Entrega em ${order.district.value}, Santos\nEndereço: ${order.address.value.trim()}` : 'Retirada no Boqueirão, Santos',
+    delivery ? `Entrega em ${order.district.value}, Curitiba\nEndereço: ${order.address.value.trim()}` : 'Retirada no Cabral, Curitiba',
     `Pagamento: ${payment}`,
   ];
   if (order.notes.value.trim()) lines.push(`Observações: ${order.notes.value.trim()}`);

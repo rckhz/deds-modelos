@@ -14,7 +14,7 @@ que pode ter. Cada modelo vive na sua pasta deste repositório e é publicado na
 2. **Idioma:** português do Brasil, texto simples e direto, como o dono do negócio falaria com o
    cliente. Nada de "solução inovadora", "experiência única", "eleve", "transforme" etc.
 3. **Nome do negócio inventado:** não pode ser uma empresa real conhecida. Cidade: pode citar
-   "Santos" ou um bairro de Santos (ex.: Gonzaga, Boqueirão, Ponta da Praia), sem número de rua.
+   "Curitiba" ou um bairro de Curitiba (ex.: Batel, Cabral, Centro Cívico), sem número de rua.
 4. **Celular primeiro:** tem que ficar ótimo em 360 a 430 px de largura, e bom em 768 e 1440.
    Nada pode passar da borda (sem rolagem lateral). Botões e campos com pelo menos 44 px de altura.
 5. **WhatsApp:** o botão principal e a função interativa terminam abrindo
@@ -47,7 +47,7 @@ que pode ter. Cada modelo vive na sua pasta deste repositório e é publicado na
 - **A função interativa** do modelo (abaixo), que é o principal da página e deve aparecer logo
   no começo (no máximo a segunda seção).
 - Serviços ou produtos, horários de funcionamento, como chegar (só o bairro, link do Google Maps
-  com a busca pelo bairro em Santos), rodapé com crédito das fotos e selo da Deds.
+  com a busca pelo bairro em Curitiba), rodapé com crédito das fotos e selo da Deds.
 
 ## Ao terminar
 
