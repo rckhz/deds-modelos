@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR" data-type="place">
 <head>
 <meta charset="utf-8">
@@ -6,85 +6,96 @@
 <meta name="page-type" content="place">
 <meta name="page-kind" content="place">
 <meta name="site-kind" content="other">
-<meta name="theme-color" content="#f9f3e6">
+<meta name="theme-color" content="#fbf7ef">
 <meta name="description" content="Monte sua pizza no Forno da Maré Alta. Entrega em Curitiba e retirada no Cabral.">
 <meta property="og:title" content="Forno da Maré Alta · Pizza em Curitiba">
 <meta property="og:description" content="Monte sua pizza para entrega em Curitiba ou retirada no Cabral.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,700&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 <script src="app.js" defer></script>
 <title>Forno da Maré Alta · Pizza em Curitiba</title>
 </head>
 <body>
 <a class="skip" href="#cardapio">Pular para o cardápio</a>
-<header class="top wrap">
-<a class="brand" href="#inicio">Forno da Maré Alta</a>
-<a class="button outline" target="_blank" rel="noopener" href="https://wa.me/5513999999999?text=Ol%C3%A1%2C%20Forno%20da%20Mar%C3%A9%20Alta!">WhatsApp</a>
+<header class="top wrap" id="inicio">
+  <a class="brand" href="#inicio" aria-label="Forno da Maré Alta, início">Forno da Maré Alta</a>
+  <nav class="main-nav" aria-label="Navegação principal">
+    <a href="#cardapio">Cardápio</a><a href="#visite">Onde estamos</a><a id="nav-cart" href="#sacola">Sacola</a>
+  </nav>
+  <a class="button outline header-contact" target="_blank" rel="noopener" href="https://wa.me/5513999999999?text=Ol%C3%A1%2C%20Forno%20da%20Mar%C3%A9%20Alta!">WhatsApp</a>
 </header>
 <div class="layout wrap">
-<main id="inicio">
-<section class="hero" data-enter>
-<div class="hero-copy">
-<p class="eyebrow">Cabral · Curitiba</p>
-<h1>Pizza quente.<br>Do forno à porta.</h1>
-<p>Peça para entregar em Curitiba ou retire no Cabral.</p>
-<p id="status" class="status" role="status"></p>
-<a class="button" href="#cardapio">Ver cardápio</a>
-</div>
-<img src="img/forno.jpg" alt="Pizza dourada saindo do forno em uma pá" fetchpriority="high">
-</section>
-<section id="cardapio" aria-labelledby="menu-title">
-<h2 id="menu-title">Cardápio</h2>
-<div class="categories" aria-label="Categorias do cardápio">
-<button type="button" data-category="salgadas" aria-pressed="true">Pizzas salgadas</button>
-<button type="button" data-category="doces" aria-pressed="false">Pizzas doces</button>
-<button type="button" data-category="bebidas" aria-pressed="false">Bebidas</button>
-<button type="button" data-category="bordas" aria-pressed="false">Bordas</button>
-</div>
-<div id="menu" class="cards"></div>
-</section>
-<section class="visit" aria-labelledby="visit-title">
-<h2 id="visit-title">No Cabral.</h2>
-<p>Terça a domingo, das 18h às 23h30.</p>
-<a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cabral%2C+Curitiba%2C+PR">Ver bairro no mapa</a>
-</section>
+<main>
+  <section class="hero" data-enter aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span aria-hidden="true">✳</span> CABRAL · CURITIBA</p>
+      <h1 id="hero-title">Pizza quente.<br>Do forno à porta.</h1>
+      <p class="hero-lead">Peça para entregar em Curitiba ou retire no Cabral.</p>
+      <p id="status" class="status" role="status"></p>
+      <a class="button" href="#cardapio">Ver cardápio <span aria-hidden="true">↗</span></a>
+      <p class="hero-note">Terça a domingo · 18h às 23h30</p>
+    </div>
+    <div class="hero-photo"><img src="img/forno.jpg" alt="Pizza saindo do forno" fetchpriority="high" width="1200" height="900"></div>
+  </section>
+  <section id="cardapio" class="menu-section" aria-labelledby="menu-title">
+    <div class="section-heading"><div><p class="eyebrow">FORNO DA MARÉ ALTA</p><h2 id="menu-title">Cardápio</h2></div><p>Escolha sua pizza, bebida ou borda.</p></div>
+    <nav class="categories" aria-label="Categorias do cardápio">
+      <button type="button" data-category="salgadas" aria-pressed="true">Salgadas</button>
+      <button type="button" data-category="doces" aria-pressed="false">Doces</button>
+      <button type="button" data-category="bebidas" aria-pressed="false">Bebidas</button>
+      <button type="button" data-category="bordas" aria-pressed="false">Bordas</button>
+    </nav>
+    <div id="menu" class="cards" aria-live="polite"></div>
+  </section>
+  <section id="visite" class="visit" aria-labelledby="visit-title">
+    <div class="visit-copy"><p class="eyebrow">CABRAL · CURITIBA</p><h2 id="visit-title">Retirada e atendimento.</h2><p>Terça a domingo, das 18h às 23h30.</p><a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Cabral%2C+Curitiba%2C+PR">Ver no mapa <span aria-hidden="true">↗</span></a></div>
+    <a class="visit-whatsapp" target="_blank" rel="noopener" href="https://wa.me/5513999999999?text=Ol%C3%A1%2C%20Forno%20da%20Mar%C3%A9%20Alta!"><span aria-hidden="true">☏</span><span><strong>Fale com a gente</strong><small>Chame no WhatsApp</small></span><span aria-hidden="true">↗</span></a>
+  </section>
 </main>
-<aside class="sidebar" aria-label="Sacola do pedido">
-<button type="button" id="mobile-bag" aria-controls="bag" aria-expanded="false"><span id="mobile-count">Sacola · 0 itens</span><strong id="mobile-total">R$ 0,00</strong></button>
-<div id="bag" class="bag">
-<div class="bag-heading"><h2>Sua sacola</h2><button type="button" id="close-bag">Fechar</button></div>
-<p id="bag-notice" class="notice" hidden></p>
-<div id="items"></div>
-<form id="checkout" hidden>
-<label>Como quer receber?<select name="fulfillment"><option>Entrega</option><option>Retirada</option></select></label>
-<div id="delivery">
-<label>Bairro<select name="district" required><option value="">Escolha seu bairro</option></select></label>
-<label>Endereço para entrega<input name="address" placeholder="Rua, número e complemento" required maxlength="180"></label>
-</div>
-<label>Forma de pagamento<select name="payment"><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select></label>
-<label id="change-field" hidden>Troco para quanto? (R$)<input name="change" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0 se não precisar"></label>
-<label>Observações <span class="muted">(opcional)</span><textarea name="notes" rows="2" maxlength="300"></textarea></label>
-<div id="totals"></div>
-<button class="button send">Enviar pedido pelo WhatsApp</button>
-</form>
-</div>
+<aside class="sidebar" id="sacola" aria-label="Sacola e finalização do pedido">
+  <button type="button" id="mobile-bag" aria-controls="bag" aria-expanded="false"><span id="mobile-count">Sacola · 0 itens</span><strong id="mobile-total">R$ 0,00</strong></button>
+  <div id="bag" class="bag">
+    <div class="bag-heading"><div><p class="eyebrow">SEU PEDIDO</p><h2>Sua sacola</h2></div><button type="button" id="close-bag" aria-label="Fechar sacola">Fechar</button></div>
+    <p id="bag-notice" class="notice" hidden></p>
+    <div id="items"></div>
+    <form id="checkout" hidden>
+      <fieldset class="fulfillment"><legend>Como quer receber? <span class="required-mark">*</span></legend><label><input type="radio" name="fulfillment" value="Entrega" checked required><span>Entrega</span></label><label><input type="radio" name="fulfillment" value="Retirada"><span>Retirada</span></label></fieldset>
+      <div id="delivery" class="form-group"><p class="form-label">Endereço de entrega</p>
+        <label><span class="field-title">Bairro <span class="required-mark">*</span></span><select name="district" required><option value="">Escolha seu bairro</option></select></label>
+        <label><span class="field-title">Rua, número e complemento <span class="required-mark">*</span></span><input name="address" placeholder="Ex.: Rua das Flores, 123, ap. 4" required maxlength="180" autocomplete="street-address"></label>
+      </div>
+      <div class="form-group"><label><span class="field-title">Forma de pagamento <span class="required-mark">*</span></span><select name="payment" required><option>Pix</option><option>Cartão na entrega</option><option>Dinheiro</option></select></label>
+        <label id="change-field" hidden>Troco para quanto? (R$)<input name="change" type="number" inputmode="decimal" min="0" step="0.01" placeholder="0 se não precisar"></label>
+      </div>
+      <label><span class="field-title">Observações <span class="muted">(opcional)</span></span><textarea name="notes" rows="2" maxlength="300" placeholder="Alguma orientação para o pedido?"></textarea></label>
+      <div id="totals"></div>
+      <button class="button send">Enviar pedido pelo WhatsApp <span aria-hidden="true">↗</span></button>
+      <p class="checkout-note">Confira os dados antes de enviar. O pedido será concluído pelo WhatsApp.</p>
+    </form>
+  </div>
 </aside>
 </div>
-<footer class="wrap">
-<p>Fotos: <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a></p>
-<p>Site modelo criado pela Deds · <a href="https://deds.com.br">deds.com.br</a></p>
+<footer class="site-footer">
+  <div class="footer-main wrap"><div class="footer-brand"><a class="brand" href="#inicio">Forno da Maré Alta</a><p>Pizza em Curitiba.</p></div>
+    <div><h2>Visite</h2><p>Cabral · Curitiba, PR</p><a href="https://www.google.com/maps/search/?api=1&amp;query=Cabral%2C+Curitiba%2C+PR" target="_blank" rel="noopener">Abrir no mapa ↗</a></div>
+    <div><h2>Horários</h2><p>Terça a domingo</p><p>18h às 23h30</p></div>
+    <div><h2>Fale com a gente</h2><a href="https://wa.me/5513999999999?text=Ol%C3%A1%2C%20Forno%20da%20Mar%C3%A9%20Alta!" target="_blank" rel="noopener">WhatsApp ↗</a></div>
+  </div>
+  <div class="footer-bottom wrap"><span>© Forno da Maré Alta</span><span>Site modelo criado pela Deds · <a href="https://deds.com.br">deds.com.br</a></span></div>
 </footer>
 <dialog id="pizza" aria-labelledby="pizza-title">
-<form id="builder">
-<div class="bag-heading"><h2 id="pizza-title">Monte sua pizza</h2><button type="button" id="close-pizza">Fechar</button></div>
-<label>Tamanho<select name="size"><option value="0">Broto</option><option value="1">Média</option><option value="2" selected>Grande</option><option value="3">Família</option></select></label>
-<label>Como você quer?<select name="split"><option value="whole">Inteira</option><option value="half">Meia a meia</option></select></label>
-<label id="first-flavor-label"><span>Sabor</span><select name="first"></select></label>
-<label id="second-flavor-label" hidden>Segunda metade<select name="second"></select></label>
-<label>Borda<select name="crust"><option value="">Sem borda recheada</option></select></label>
-<p id="half-hint" class="muted" hidden>Vale o preço do sabor mais caro.</p>
-<div class="builder-bottom"><strong id="pizza-price" aria-live="polite"></strong><button class="button">Adicionar à sacola</button></div>
-</form>
+  <form id="builder">
+    <div class="bag-heading"><div><p class="eyebrow">PERSONALIZE</p><h2 id="pizza-title">Monte sua pizza</h2></div><button type="button" id="close-pizza">Fechar</button></div>
+    <label>Tamanho<select name="size"><option value="0">Broto</option><option value="1">Média</option><option value="2" selected>Grande</option><option value="3">Família</option></select></label>
+    <label>Como você quer?<select name="split"><option value="whole">Inteira</option><option value="half">Meia a meia</option></select></label>
+    <label id="first-flavor-label"><span>Sabor</span><select name="first"></select></label>
+    <label id="second-flavor-label" hidden>Segunda metade<select name="second"></select></label>
+    <label>Borda<select name="crust"><option value="">Sem borda recheada</option></select></label>
+    <p id="half-hint" class="muted" hidden>Vale o preço do sabor mais caro.</p>
+    <div class="builder-bottom"><strong id="pizza-price" aria-live="polite"></strong><button class="button">Adicionar à sacola</button></div>
+  </form>
 </dialog>
 <div id="announcement" class="sr-only" role="status"></div>
 </body>
