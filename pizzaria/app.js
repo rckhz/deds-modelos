@@ -125,6 +125,7 @@ function renderBag() {
       <button type="button" data-index="${index}" data-action="more" aria-label="Aumentar quantidade de ${item.name}">+</button>
       <button type="button" class="remove" data-index="${index}" data-action="remove" aria-label="Remover ${item.name}">Remover</button>
     </div></div>`).join('') : '<p class="muted">Sua sacola está vazia. Escolha algo no cardápio.</p>';
+  mobileBag.hidden = !items.length;
   checkout.hidden = !items.length;
   updateCheckout();
 }
@@ -133,7 +134,7 @@ function setBag(open) {
   bag.classList.toggle('is-open', open);
   mobileBag.setAttribute('aria-expanded', String(open));
   if (open) byId('close-bag').focus();
-  else mobileBag.focus();
+  else (mobileBag.hidden ? byId('nav-cart') : mobileBag).focus();
 }
 
 document.querySelectorAll('[data-category]').forEach(button => {

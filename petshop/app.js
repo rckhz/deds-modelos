@@ -601,5 +601,15 @@
   renderDays();
   renderSlots();
   updateDynamicPricesAndSummaries();
+  document.querySelectorAll('.quick-size [data-size]').forEach(function (button) {
+    button.addEventListener('click', function () {
+      setStep(1, false);
+      form.querySelector('input[name="porte"][value="' + button.dataset.size + '"]').click();
+      var coat = form.querySelector('input[name="pelo"]:checked');
+      coat.closest('fieldset').scrollIntoView({ block: 'center' });
+      coat.focus({ preventScroll: true });
+    });
+  });
+
   setStep(1, false);
 })();

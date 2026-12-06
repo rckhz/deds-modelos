@@ -6,7 +6,7 @@
 };
 const defects = ["Tela quebrada","Bateria","Conector de carga","Câmera","Não liga","Caiu na água"];
 const times = ["2 a 4 horas","1 a 2 horas","2 a 4 horas","2 a 3 horas","1 a 3 dias úteis","2 a 4 dias úteis"];
-const titles = ["Qual é a marca?","Qual é o modelo?","Qual é o defeito?","Seu orçamento estimado"];
+const titles = ["Qual é a marca do seu celular?","Qual é o modelo?","Qual é o defeito?","Seu orçamento estimado"];
 const money = value => value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const whatsapp = message => "https://wa.me/5513999999999?text=" + encodeURIComponent(message);
 const wizard = document.querySelector("#wizard");

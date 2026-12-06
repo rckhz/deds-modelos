@@ -1381,3 +1381,8 @@ input {
     transition: none !important;
   }
 }
+
+.quick-size { margin: 20px 0; padding: 0; border: 0; min-width: 0; }
+.quick-size legend { margin-bottom: 10px; font-weight: 700; }
+.quick-size > div { display: flex; flex-wrap: wrap; gap: 8px; }
+.quick-size .btn { width: auto; min-height: 44px; padding-inline: 14px; }
