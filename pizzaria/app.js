@@ -168,6 +168,11 @@ builder.addEventListener('submit', event => {
 byId('close-pizza').addEventListener('click', () => dialog.close());
 mobileBag.addEventListener('click', () => setBag(!bag.classList.contains('is-open')));
 byId('close-bag').addEventListener('click', () => setBag(false));
+document.querySelector('a[href="#sacola"]').addEventListener('click', event => {
+  event.preventDefault();
+  if (window.matchMedia('(max-width: 999px)').matches) setBag(true);
+  else bag.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
 bag.addEventListener('keydown', event => {
   if (event.key === 'Escape' && bag.classList.contains('is-open')) setBag(false);
 });
