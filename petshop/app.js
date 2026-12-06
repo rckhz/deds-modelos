@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var WHATSAPP_NUMBER = '5513999999999';
+  var WHATSAPP_NUMBER = '5513996694454';
 
   var BASE_BATH = {
     pequeno: 54.90,

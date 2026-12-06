@@ -1,7 +1,7 @@
 'use strict';
 
 (function () {
-  const WHATSAPP_NUMBER = '5513999999999';
+  const WHATSAPP_NUMBER = '5513996694454';
 
   const DAYS = {
     seg: {

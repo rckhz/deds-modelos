@@ -18,8 +18,8 @@ que pode ter. Cada modelo vive na sua pasta deste repositório e é publicado na
 4. **Celular primeiro:** tem que ficar ótimo em 360 a 430 px de largura, e bom em 768 e 1440.
    Nada pode passar da borda (sem rolagem lateral). Botões e campos com pelo menos 44 px de altura.
 5. **WhatsApp:** o botão principal e a função interativa terminam abrindo
-   `https://wa.me/5513999999999?text=<mensagem montada, com encodeURIComponent>`. Use exatamente
-   esse número fictício (`5513999999999`), nunca um número real. Mostre um resumo do que foi
+   `https://wa.me/5513996694454?text=<mensagem montada, com encodeURIComponent>`. Use exatamente
+   esse número fictício (`5513996694454`), nunca um número real. Mostre um resumo do que foi
    escolhido antes de enviar.
 6. **Fotos:** só fotos com licença livre (Unsplash, Pexels ou Wikimedia Commons), baixadas para
    `<pasta>/img/`, em `.jpg` ou `.webp`, até **250 KB** cada (redimensione para no máximo 1600 px de

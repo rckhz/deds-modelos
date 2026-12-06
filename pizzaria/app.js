@@ -33,7 +33,7 @@ const order = checkout.elements;
 const bag = byId('bag');
 const mobileBag = byId('mobile-bag');
 const items = [];
-const whatsapp = 'https://wa.me/5513999999999?text=';
+const whatsapp = 'https://wa.me/5513996694454?text=';
 const closedNotice = 'O pedido será preparado e entregue ou ficará disponível para retirada quando abrirmos.';
 let isOpen = false;
 
