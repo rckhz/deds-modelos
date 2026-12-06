@@ -1,33 +1,55 @@
 :root {
-  --bg: #FFFBF4;
+  --bg: #FCFBF8;
   --surface: #FFFFFF;
-  --surface-alt: #F6EFE2;
-  --primary: #0F766E;
-  --primary-hover: #0B5E58;
-  --primary-soft: #E4F4F1;
-  --accent: #E86A33;
-  --accent-soft: #FFF0E6;
-  --accent-ink: #9A3412;
+  --surface-alt: #F3F1E9;
+  --primary: #54745D;
+  --primary-hover: #405D49;
+  --primary-soft: #EAF0E9;
+  --accent: #54745D;
+  --accent-soft: #EAF0E9;
+  --accent-ink: #405D49;
   --sun: #F6C95E;
   --ink: #192624;
   --ink-muted: #4C5D59;
-  --border: #E5DCCB;
-  --border-strong: #C9BDAA;
-  --footer-bg: #152422;
+  --border: #E7E5DC;
+  --border-strong: #D1D0C5;
+  --footer-bg: #30473A;
   --footer-ink: #F4EFE6;
-  --wa: #1F7A4D;
-  --wa-hover: #17623D;
+  --wa: #54745D;
+  --wa-hover: #405D49;
   --danger: #B42318;
   --danger-soft: #FEF3F2;
   --busy-bg: #EFEAE1;
   --busy-ink: #6D665C;
   --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 22px;
-  --shadow-sm: 0 2px 10px rgba(25, 38, 36, 0.05);
-  --shadow-md: 0 12px 32px rgba(25, 38, 36, 0.08);
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --shadow-sm: 0 2px 8px rgba(25, 38, 36, 0.035);
+  --shadow-md: 0 8px 24px rgba(25, 38, 36, 0.055);
   --font-display: 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
   --font-sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Calm, consistent surfaces and responsive editorial layout. */
+body { background: var(--surface); }
+.site-header { background: rgba(255,255,255,.96); border-bottom: 1px solid var(--border); }
+.hero { background: var(--bg); }
+.hero-grid { gap: clamp(32px, 6vw, 84px); }
+.hero-media img { border-radius: var(--radius-lg); }
+.section { padding-top: clamp(52px, 7vw, 88px); padding-bottom: clamp(52px, 7vw, 88px); }
+.section-scheduler, .section-products { background: var(--bg); }
+.service-card, .product-card, .visit-card, .wizard-card, .summary-aside { border: 1px solid var(--border); box-shadow: none; }
+.service-card, .product-card, .visit-card { border-radius: var(--radius-md); }
+.photo-frame img { border-radius: var(--radius-md); }
+.service-card:hover, .product-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-sm); }
+.btn { border-radius: 8px; }
+.main-nav a { font-weight: 500; }
+.site-footer { background: var(--footer-bg); }
+@media (max-width: 767px) {
+  .header-inner { gap: 12px; }
+  .btn-header { padding-inline: 12px; }
+  .hero { padding-block: 40px; }
+  .hero-media img { max-height: 340px; object-fit: cover; }
 }
 
 *,
