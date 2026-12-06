@@ -212,7 +212,7 @@ checkout.addEventListener('submit', event => {
   ];
   if (order.notes.value.trim()) lines.push(`Observações: ${order.notes.value.trim()}`);
   if (!isOpen) lines.push('', 'Pedido para a próxima abertura.');
-  window.open(whatsapp + encodeURIComponent("Gostei do site modelo pizzaria e quero uma proposta!"), '_blank', 'noopener');
+  window.open(whatsapp + encodeURIComponent("Gostei do site modelo pizzaria e quero um site assim para o meu negócio!"), '_blank', 'noopener');
 });
 
 config.first.replaceChildren(...pizzas.map(pizza => new Option(pizza.name, pizza.id)));

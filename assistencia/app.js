@@ -8,7 +8,7 @@ const defects = ["Tela quebrada","Bateria","Conector de carga","Câmera","Não l
 const times = ["2 a 4 horas","1 a 2 horas","2 a 4 horas","2 a 3 horas","1 a 3 dias úteis","2 a 4 dias úteis"];
 const titles = ["Qual é a marca do seu celular?","Qual é o modelo?","Qual é o defeito?","Seu orçamento estimado"];
 const money = value => value.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
-const whatsapp = message => "https://wa.me/5513996694454?text=" + encodeURIComponent("Gostei do site modelo assistência de celular e quero uma proposta!");
+const whatsapp = message => "https://wa.me/5513996694454?text=" + encodeURIComponent("Gostei do site modelo assistência de celular e quero um site assim para o meu negócio!");
 const wizard = document.querySelector("#wizard");
 document.querySelector("#contato").href = whatsapp("Olá, Ponto de Solda! Preciso de assistência para meu celular.");
 const selected = [];

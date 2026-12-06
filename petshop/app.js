@@ -253,7 +253,7 @@
       lines.push('- Observações: ' + state.obs);
     }
 
-    return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent("Gostei do site modelo pet shop e quero uma proposta!");
+    return 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent("Gostei do site modelo pet shop e quero um site assim para o meu negócio!");
   }
 
   function updateDynamicPricesAndSummaries() {
